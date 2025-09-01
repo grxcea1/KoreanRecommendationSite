@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Kdrama recommendation system</title>
+        <!-- css stylesheet link-->
+        <link rel="stylesheet" href="main.css">
+    </head>
+    <body>
+        <!-- Video Background -->
+        <video class="video-background" autoplay loop muted> <!-- video will play immediatley on repeat and with no sound -->
+            <source src="images/wallpaper 6.mp4" type="video/mp4"><!--source file for the video-->
+            Your browser does not support the video tag.<!-- error message -->
+        </video>
+
+        <!-- Header -->
+        <div class="header-container">
+            <h1>K-Drama recommendation system</h1><!--header title for the page-->
+        </div>
+
+        <!-- Search Bar -->
+        <div class="search">
+            <input type="text" id="search-bar" placeholder="Search for a K-Drama"><!--searchbar with message inside-->
+            <button id="search-button">Search</button>
+        </div>
+
+        <!-- Results Display Area -->
+        <div id="results"></div><!--displays results of search-->
+
+        <!-- JavaScript file link -->
+        <script src="main.js"></script><!--link to js-->
+    </body>
+</html>

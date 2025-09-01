@@ -1,0 +1,78 @@
+/*default margin and padding*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;/*box-sizing should include padding and border*/
+}
+
+/*styling for the whole page */
+body{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; /*main font*/
+    color: rgb(23, 23, 23);/*colour of the text*/
+    line-height: 1.6;/*space between lines*/
+    display: flex; /*centering eveyrthing*/
+    justify-content: center;
+    flex-direction: column; 
+    align-items: center; 
+}
+
+
+h1{
+    font-family:'Times New Roman', Times, serif;/*title font*/
+    background-color: rgba(250, 127, 39, 0.8) !important;/*orange background*/
+    color: #1606ab !important;/*dark blue set togo with background video chosen */
+    text-align: center;/*used this to center the text horizontally*/
+    padding: 20px 0;/*space above and below*/
+    width: 80vw;
+    font-size: 2rem;/*size of text*/
+    text-transform: uppercase;/*all uppercase*/
+    border-bottom: 2px solid #ffa500;/*for an orange border under the heading*/
+}  
+
+
+.video-background{
+    position: fixed;/*sticks video in place*/
+    top: 0;
+    left:0;
+    width: 100%;/*cover full width*/
+    height: 100%;/*cover full height*/
+    object-fit: cover;/*keeps background video unstretched*/
+    z-index: -1;/*makes sure background stays behind the words*/
+}
+
+/*centers everything vertically*/
+.search {
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+}
+
+
+#search-bar {
+    position:relative;
+    width: 300%;
+    padding: 10px;/*space inside box*/
+    font-size: 16px;/*text size*/
+    border: 2px solid #ffa500;/*solid orange border*/
+    border-radius: 50px ; /*rounded shape*/
+    margin-bottom: 30px;/*space below*/
+    margin-top: 200px;/*space above pushing search bar down*/ 
+}
+
+#search-button {
+    padding: 10px 20px;/*space inside button*/
+    font-size: 16px;
+    background-color:  rgba(250, 127, 39, 0.9);/*orange background*/
+    color: #1606ab;/*blue text colour*/
+    border: none;/*remove border*/
+    border-radius: 5px;/*rounded corners*/
+    cursor: pointer;
+}
+
+#search-button:hover {
+    background-color: #ff7f00; /*orange background colour*/
+}
+
+#results {
+    margin-top: 20px;/*space above results*/
+}
